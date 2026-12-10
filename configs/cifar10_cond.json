@@ -1,0 +1,52 @@
+{
+  "args": {
+    "data_dir": "E:\\Coursework\\04-1\\深度学习技术\\diffusion_project\\data\\cifar10",
+    "out_dir": "E:\\Coursework\\04-1\\深度学习技术\\diffusion_project\\runs\\cifar10_cond",
+    "steps": 40000,
+    "batch_size": 128,
+    "lr": 0.0002,
+    "warmup": 1000,
+    "min_lr_ratio": 0.05,
+    "base_ch": 96,
+    "ch_mult": "1,2,2,2",
+    "num_res_blocks": 2,
+    "attn_res": "16",
+    "dropout": 0.1,
+    "p_uncond": 0.1,
+    "ema_decay": 0.9999,
+    "timesteps": 1000,
+    "schedule": "cosine",
+    "save_every": 4000,
+    "sample_every": 4000,
+    "sample_steps": 50,
+    "sample_guidance": 2.0,
+    "num_workers": 4,
+    "seed": 0,
+    "amp": "bf16",
+    "channels_last": true,
+    "log_every": 100,
+    "max_seconds": 5400.0,
+    "resume": "E:\\Coursework\\04-1\\深度学习技术\\diffusion_project\\runs\\cifar10_cond\\ckpt\\step_008000.pt"
+  },
+  "model": {
+    "in_ch": 3,
+    "base_ch": 96,
+    "ch_mult": [
+      1,
+      2,
+      2,
+      2
+    ],
+    "num_res_blocks": 2,
+    "attn_resolutions": [
+      16
+    ],
+    "dropout": 0.1,
+    "num_classes": 10,
+    "temb_dim": 512,
+    "img_size": 32
+  },
+  "num_params": 22836195,
+  "device": "NVIDIA GeForce RTX 4070 Ti SUPER",
+  "torch": "2.9.1+cu126"
+}

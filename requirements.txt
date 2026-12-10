@@ -1,0 +1,19 @@
+# 环境依赖（Windows + NVIDIA RTX 4070 Ti SUPER 实测）
+# 注意：Windows 下 PyPI 的 torch 是 CPU 版，必须安装 CUDA 12.6 版本的 wheel。
+# 国内镜像（SJTU）: https://mirror.sjtu.edu.cn/pytorch-wheels/cu126
+torch==2.9.1+cu126
+torchvision==0.24.1+cu126
+numpy==2.5.5
+pillow==13.0.0
+matplotlib==3.11.2
+tqdm==4.70.1
+pyarrow==26.0.1
+python-docx==1.2.0
+pandas==3.1.2
+scipy==1.18.1
+
+# 安装命令（已验证）:
+#   python -m pip install torch==2.9.1+cu126 torchvision==0.24.1+cu126 \
+#       --index-url https://mirror.sjtu.edu.cn/pytorch-wheels/cu126
+#   python -m pip install matplotlib tqdm pyarrow pandas scipy \
+#       --index-url https://pypi.tuna.tsinghua.edu.cn/simple
